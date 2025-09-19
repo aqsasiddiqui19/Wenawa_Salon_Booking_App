@@ -1,0 +1,377 @@
+<main class="main-content">
+  <div>
+    <section class="w-full py-16">
+      <div class="flex flex-col-reverse md:flex-row items-center max-w-7xl mx-auto px-6 gap-12">
+        <!-- Text section -->
+        <div class="md:w-1/2 text-center md:text-left">
+          <div class="px-6 md:px-12 lg:px-16 xl:px-20">
+            <div class="max-w-2xl space-y-6 animate-fade-in-up">
+              <div>
+                <h1
+                  class="text-4xl md:text-5xl lg:text-6xl font-['Playfair_Display'] font-extrabold text-purple-900 tracking-tight leading-tight">
+                  Your <span class="text-pink-500 italic">Beauty</span>, Our Passion
+                </h1>
+                <p class="mt-4 text-lg md:text-xl font-['Poppins'] font-medium text-gray-700 leading-relaxed">
+                  Experience professional salon services that make you look and feel your absolute best.
+                </p>
+              </div>
+              <div class="flex flex-wrap gap-4">
+                <button type="button" (click)="goToBookings()"
+                  class="px-8 py-3 bg-pink-500 hover:bg-pink-600 text-white font-semibold rounded-full transition-all transform hover:scale-105 shadow-lg tracking-wide">
+                  Book Now
+                </button>
+                <button type="button" (click)="goToServices()"
+                  class="px-8 py-3 border-2 border-pink-500 text-pink-500 hover:bg-pink-50 font-semibold rounded-full transition-all tracking-wide">
+                  View Services
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="md:w-1/2">
+          <img
+            alt="Portrait of a beautiful woman with glowing skin and natural makeup, soft pink background, smiling gently"
+            class="rounded-3xl shadow-lg mx-auto max-w-full" height="600"
+            src="/assets/Images/bannerImage/banner_image.png" width="600" />
+        </div>
+      </div>
+    </section>
+
+    <div class="px-6 md:px-12 lg:px-20 ">
+      <div class="p-8 mb-16">
+        <div class="mt-20">
+          <!----Service Section------>
+          <section>
+            <div class="text-center mb-20 animate-fade-in-up ">
+              <h2 class="text-4xl md:text-5xl font-extrabold text-purple-800 mb-6 relative inline-block">
+                Our Signature Services
+                <span class="block w-20 h-1 bg-pink-500 mx-auto mt-3 rounded-full"></span>
+              </h2>
+              <p class="text-lg md:text-xl text-gray-600 max-w-2xl mx-auto leading-relaxed mb-20">
+                From wardrobe curation to personal shopping, we offer comprehensive styling solutions.
+              </p>
+            </div>
+
+          <div class="bg-white rounded-2xl p-6 mt-12 mb-8">
+            <!-- Services Grid -->
+              <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
+              <!-- Service Card 1 -->
+              <div
+                class="service-card group bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300">
+                <div class="h-56 overflow-hidden">
+                  <img src="/assets/Images/mainServicePage/main_service_page_image_1.png" alt="nail art"
+                    class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" />
+                </div>
+                <div class="p-6 text-center">
+                  <h3 class="text-xl font-semibold text-gray-800 group-hover:text-purple-600">Nail Art</h3>
+                  <p class="text-gray-600 mt-2 text-sm">
+                    Creative and custom nail art designs to express your unique style.
+                  </p>
+
+                  <button type="button" (click)="goToServices()"
+                    class="mt-4 px-6 py-2 bg-purple-600 text-white rounded-full font-medium hover:bg-purple-700 transition-all">
+                    Explore Service
+                  </button>
+                </div>
+              </div>
+
+              <!-- Service Card 2 -->
+              <div
+                class="service-card group bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300">
+                <div class="h-56 overflow-hidden">
+                  <img src="/assets/Images/mainServicePage/main_service_page_image_2.png" alt="hair coloring"
+                    class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" />
+                </div>
+                <div class="p-6 text-center">
+                  <h3 class="text-xl font-semibold text-gray-800 group-hover:text-purple-600">Hair Coloring</h3>
+                  <p class="text-gray-600 mt-2 text-sm">
+                    Transform your look with our expert hair coloring services.
+                  </p>
+
+                  <button type="button" (click)="goToServices()"
+                    class="mt-4 px-6 py-2 bg-purple-600 text-white rounded-full font-medium hover:bg-purple-700 transition-all">
+                    Explore Service
+                  </button>
+                </div>
+              </div>
+
+              <!-- Service Card 3 -->
+              <div
+                class="service-card group bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300">
+
+                <!-- Image -->
+                <div class="h-56 overflow-hidden">
+                  <img src="/assets/Images/mainServicePage/main_service_page_image_5.png" alt="facial treatment"
+                    class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" />
+                </div>
+
+                <!-- Content -->
+                <div class="p-6 text-center">
+                  <h3 class="text-xl font-semibold text-gray-800 group-hover:text-purple-600">Facial</h3>
+                  <p class="text-gray-600 mt-2 text-sm">
+                    Refresh your skin with our customized facial treatments.
+                  </p>
+
+
+                  <button type="button" (click)="goToServices()"
+                    class="mt-4 px-6 py-2 bg-purple-600 text-white rounded-full font-medium hover:bg-purple-700 transition-all">
+                    Explore Service
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>  
+          </section>
+
+          <!----Stylists Section---->
+          <section class="py-20">
+            <div class="text-center mb-16 animate-fade-in-up max-w-7xl mx-auto px-6 lg:px-8">
+              <h2 class="text-4xl md:text-5xl font-extrabold text-purple-800 mb-6 relative inline-block">
+                Meet Our Stylists
+                <span class="block w-24 h-1 bg-purple-600 mx-auto mt-3 rounded-full"></span>
+              </h2>
+              <p class="text-lg md:text-xl text-gray-600 max-w-2xl mx-auto leading-relaxed">
+                Our team of certified fashion experts brings diverse backgrounds and specialized expertise.
+              </p>
+            </div>
+
+            <!-- Stylist Team Section -->
+            <div class="bg-white rounded-2xl p-6 mt-28 mb-5">
+              <!-- Stylist Grid -->
+              <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
+                <!-- Stylist Card 1 -->
+                <div
+                  class="service-card group bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300">
+                  <div class="h-56 overflow-hidden">
+                    <img src="/assets/Images/mainPageImage/main_page_image_1.png" alt="nail stylist"
+                      class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" />
+                  </div>
+                  <div class="p-6 text-center">
+                    <h3 class="text-xl font-semibold text-gray-800 group-hover:text-purple-600">Sophia Martinez</h3>
+                    <p class="text-gray-600 mt-2 text-sm">
+                      Designing nails with precision and care,
+                      beauty that is always at your fingertips.
+                    </p>
+                    <button type="button" (click)="goToStylists()"
+                      class="mt-4 px-6 py-2 bg-purple-600 text-white rounded-full font-medium hover:bg-purple-700 transition-all">
+                      Book Now
+                    </button>
+                  </div>
+                </div>
+
+                <!-- Stylist Card 2 -->
+                <div
+                  class="service-card group bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300">
+                  <div class="h-56 overflow-hidden">
+                    <img src="/assets/Images/mainPageImage/main_page_image_4.png" alt="hair stylist"
+                      class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" />
+                  </div>
+                  <div class="p-6 text-center">
+                    <h3 class="text-xl font-semibold text-gray-800 group-hover:text-purple-600">Camila William</h3>
+                    <p class="text-gray-600 mt-2 text-sm">
+                      Crafting styles that suit your personality,
+                      because your hair deserves artistry.
+                    </p>
+                    <button type="button" (click)="goToStylists()"
+                      class="mt-4 px-6 py-2 bg-purple-600 text-white rounded-full font-medium hover:bg-purple-700 transition-all">
+                      Book Now
+                    </button>
+                  </div>
+                </div>
+
+                <!-- Stylist Card 3 -->
+                <div
+                  class="service-card group bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300">
+                  <div class="h-56 overflow-hidden">
+                    <img src="/assets/Images/mainPageImage/main_page_image_8.png" alt="facial stylist"
+                      class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" />
+                  </div>
+                  <div class="p-6 text-center">
+                    <h3 class="text-xl font-semibold text-gray-800 group-hover:text-purple-600">Elodie Davis</h3>
+                    <p class="text-gray-600 mt-2 text-sm">
+                      Personalized treatments, gentle touch,
+                      revealing the beauty you deserve so much.
+                    </p>
+                    <button type="button" (click)="goToStylists()"
+                      class="mt-4 px-6 py-2 bg-purple-600 text-white rounded-full font-medium hover:bg-purple-700 transition-all">
+                      Book Now
+                    </button>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+          </section>
+
+          <!----Exclusive Package-->
+
+          <section class=" bg-gradient-to-b from-purple-50 via-white to-purple-100  mt-10">
+            <div class="max-w-7xl mx-auto lg:px-8"> 
+              <!-- Section Title -->
+              <div class="text-center mb-20">
+                <h2 class="text-4xl md:text-5xl font-extrabold text-purple-800 mb-6 relative inline-block">
+
+                  <!-- class="text-4xl md:text-5xl font-['Playfair_Display'] font-extrabold text-purple-900 mb-6 relative inline-block tracking-tight"> -->
+                  ✨ Exclusive <span class="text-pink-500 italic">Packages</span>
+                  <span class="block w-24 h-1 bg-purple-600 mx-auto mt-4 rounded-full"></span>
+                </h2>
+                <p class="text-lg md:text-xl text-gray-600 max-w-2xl mx-auto mb-28">
+                  Hand-picked beauty bundles designed for your transformation ✨
+                </p>
+              </div>
+
+              <!-- Cards -->
+              <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-10 py-6">
+
+                <!-- Glow Package -->
+                <div
+                  class="relative bg-white/80 backdrop-blur-xl rounded-3xl shadow-xl overflow-hidden border border-purple-100 hover:shadow-2xl hover:-translate-y-2 transition-all duration-300 group">
+
+                  <!-- Ribbon -->
+                  <div
+                    class="absolute top-4 right-4 bg-pink-500 text-white text-xs font-semibold px-3 py-1 rounded-full shadow-md">
+                    Best Deal
+                  </div>
+
+                  <div class="p-8 space-y-6">
+                    <div class="text-center">
+                      <h4 class="text-2xl font-bold text-purple-900 mb-2 group-hover:text-pink-500 transition-colors">
+                        Glow Package
+                      </h4>
+                      <p class="text-gray-500">Facial + Manicure</p>
+                    </div>
+
+                    <div class="text-center">
+                      <span class="text-4xl font-extrabold text-purple-900">$120</span>
+                      <span class="text-lg text-gray-400 line-through ml-2">$140</span>
+                    </div>
+
+                    <ul class="space-y-3 text-gray-700">
+                      <li class="flex items-center"><span class="w-2 h-2 bg-pink-400 rounded-full mr-3"></span>
+                        Signature Facial</li>
+                      <li class="flex items-center"><span class="w-2 h-2 bg-pink-400 rounded-full mr-3"></span> Classic
+                        Manicure</li>
+                      <li class="flex items-center"><span class="w-2 h-2 bg-pink-400 rounded-full mr-3"></span> Free
+                        Consultation</li>
+                    </ul>
+                    <button type="button" (click)="goToServices()"
+                      class="w-full bg-dee-purple  py-3 rounded-full bg-purple-600 text-white hover:bg-purple-800 transition-colors font-medium">
+                      Book Package
+                    </button>
+                  </div>
+                </div>
+
+                <!-- Complete Makeover -->
+                <div
+                  class="relative bg-white/80 backdrop-blur-xl rounded-3xl shadow-xl overflow-hidden border border-purple-100 hover:shadow-2xl hover:-translate-y-2 transition-all duration-300 group">
+
+                  <!-- Ribbon -->
+                  <div
+                    class="absolute top-4 right-4 bg-purple-700 text-white text-xs font-semibold px-3 py-1 rounded-full shadow-md">
+                    Most Popular
+                  </div>
+
+                  <div class="p-8 space-y-6">
+                    <div class="text-center">
+                      <h4 class="text-2xl font-bold text-purple-900 mb-2 group-hover:text-pink-500 transition-colors">
+                        Complete Makeover
+                      </h4>
+                      <p class="text-gray-500">Hair + Nails + Skin</p>
+                    </div>
+
+                    <div class="text-center">
+                      <span class="text-4xl font-extrabold text-purple-900">$280</span>
+                      <span class="text-lg text-gray-400 line-through ml-2">$340</span>
+                    </div>
+
+                    <ul class="space-y-3 text-gray-700">
+                      <li class="flex items-center"><span class="w-2 h-2 bg-pink-400 rounded-full mr-3"></span> Cut,
+                        Color & Style</li>
+                      <li class="flex items-center"><span class="w-2 h-2 bg-pink-400 rounded-full mr-3"></span> Gel
+                        Mani-Pedi</li>
+                      <li class="flex items-center"><span class="w-2 h-2 bg-pink-400 rounded-full mr-3"></span>
+                        Signature Facial</li>
+                      <li class="flex items-center"><span class="w-2 h-2 bg-pink-400 rounded-full mr-3"></span> Free
+                        Touch-up</li>
+                    </ul>
+                    <button type="button" (click)="goToServices()"
+                      class="w-full bg-dee-purple  py-3 rounded-full bg-purple-600 text-white hover:bg-purple-800 transition-colors font-medium">
+                      Book Package
+                    </button>
+
+                  </div>
+                </div>
+
+                <!-- Bridal Package -->
+                <div
+                  class="relative bg-white/80 backdrop-blur-xl rounded-3xl shadow-xl overflow-hidden border border-purple-100 hover:shadow-2xl hover:-translate-y-2 transition-all duration-300 group">
+
+                  <!-- Ribbon -->
+                  <div
+                    class="absolute top-4 right-4 bg-gradient-to-r from-pink-600 to-red-500 text-white text-xs font-semibold px-3 py-1 rounded-full shadow-md">
+                    Premium Choice
+                  </div>
+
+                  <div class="p-8 space-y-6">
+                    <div class="text-center">
+                      <h4 class="text-2xl font-bold text-purple-900 mb-2 group-hover:text-pink-500 transition-colors">
+                        Bridal Package
+                      </h4>
+                      <p class="text-gray-500">Wedding Day Ready</p>
+                    </div>
+
+                    <div class="text-center">
+                      <span class="text-4xl font-extrabold text-purple-900">$450</span>
+                      <span class="text-lg text-gray-400 line-through ml-2">$520</span>
+                    </div>
+
+                    <ul class="space-y-3 text-gray-700">
+                      <li class="flex items-center"><span class="w-2 h-2 bg-pink-400 rounded-full mr-3"></span> Bridal
+                        Hair & Makeup Trial</li>
+                      <li class="flex items-center"><span class="w-2 h-2 bg-pink-400 rounded-full mr-3"></span> Wedding
+                        Day Services</li>
+                      <li class="flex items-center"><span class="w-2 h-2 bg-pink-400 rounded-full mr-3"></span> Luxury
+                        Skincare Prep</li>
+                      <li class="flex items-center"><span class="w-2 h-2 bg-pink-400 rounded-full mr-3"></span> Bridal
+                        Party Discounts</li>
+                    </ul>
+                    <button type="button" (click)="goToServices()"
+                      class="w-full bg-dee-purple  py-3 rounded-full bg-purple-600 text-white hover:bg-purple-800 transition-colors font-medium">
+                      Book Package
+                    </button>
+
+                  </div>
+                </div>
+
+              </div>
+            </div>
+          </section>
+
+ 
+         <!-- CTA Section -->
+          <div
+            class="relative bg-gradient-to-r from-purple-600 via-pink-500 to-red-400 rounded-3xl  p-12 text-center mt-28 mb-20 shadow-2xl overflow-hidden mt-28">
+
+            <!-- Decorative Glow -->
+            <div class="absolute inset-0 bg-white/10 backdrop-blur-lg rounded-3xl pointer-events-none"></div>
+
+            <div class="relative z-10">
+              <h2 class="text-4xl md:text-5xl font-extrabold text-white mb-4 leading-tight">
+                Ready to <span class="italic text-yellow-300">Transform</span> Your Style?
+              </h2>
+              <p class="text-white/90 mb-8 max-w-2xl mx-auto text-lg md:text-xl">
+                Book your free <strong>30-minute discovery call</strong> today and take the first step toward effortless
+                style ✨
+              </p>
+
+              <button type="button" (click)="goToBookings()"
+                class="inline-block bg-white text-purple-700 px-10 py-4 rounded-full font-bold text-lg shadow-lg hover:shadow-2xl hover:scale-105 hover:bg-purple-50 transition-all duration-300">
+                Schedule Appointment
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</main>

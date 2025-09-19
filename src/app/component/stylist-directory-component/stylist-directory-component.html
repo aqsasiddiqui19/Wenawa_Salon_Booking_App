@@ -1,0 +1,300 @@
+<section id="stylists" class="py-20 bg-white/50">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+    <div class="text-center mb-20 mt-10">
+      <!-- Gradient Heading -->
+      <h3
+        class="text-4xl md:text-5xl font-serif font-bold bg-gradient-to-r from-purple-600 via-pink-500 to-rose-400 bg-clip-text text-transparent mb-6 relative inline-block">
+        Our Expert Stylists
+        <!-- Underline Accent -->
+        <span class="block w-24 h-1 bg-gradient-to-r from-pink-400 to-purple-600 mx-auto mt-3 rounded-full"></span>
+      </h3>
+
+      <!-- Subtitle -->
+      <p class="text-lg md:text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
+        Meet our <span class="text-purple-600 font-semibold">skilled stylists</span> who are ready to provide
+        personalized beauty treatments
+      </p>
+    </div>
+
+
+    <div class="flex flex-wrap gap-4 mb-10 justify-center">
+      <button *ngFor="let category of stylistCategories" (click)="onStylistCategoryChange(category)" [ngClass]="[
+      selectedStylistCategory === category
+        ? 'bg-gradient-to-r from-pink-400 to-pink-600 text-white shadow-lg'
+        : 'bg-white text-pink-600 border border-pin-300 hover:bg-pink-100'
+    ]" class="px-6 py-2 rounded-full font-medium transition-all transform hover:scale-105 focus:outline-none">
+        {{ category }}
+      </button>
+    </div>
+
+    <div *ngIf="selectedStylistCategory === 'All' || selectedStylistCategory === 'HairStylist'">
+      <!-- Heading Section -->
+      <div class="text-center mb-16 mt-20">
+        <!-- Gradient Heading -->
+        <h1
+          class="text-4xl md:text-5xl font-extrabold bg-gradient-to-r from-purple-700 via-pink-500 to-rose-400 bg-clip-text text-transparent mb-4 drop-shadow-sm">
+          Hair Stylist
+          <!-- Underline Accent -->
+          <span class="block w-20 h-1 bg-gradient-to-r from-pink-400 to-purple-600 mx-auto mt-3 rounded-full"></span>
+        </h1>
+
+        <!-- Subtitle -->
+        <p class="text-lg md:text-xl text-gray-600 max-w-2xl mx-auto leading-relaxed">
+          Discover our <span class="text-purple-600 font-semibold">premium hair styling services</span>
+          to enhance your look with professional care.
+        </p>
+      </div>
+
+
+      <!-- Stylists Grid -->
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div *ngFor="let stylist of hairStylists"
+          class="service-card bg-white/80 rounded-2xl p-6 shadow-lg hover:shadow-xl transition-shadow cursor-pointer"
+          (click)="goToStylist(stylist)">
+
+          <!-- Image & Rating -->
+          <div class="relative rounded-xl overflow-hidden mb-4">
+            <img [src]="stylist.image" [alt]="stylist.name" class="w-full h-48 object-cover rounded-xl" />
+            <span
+              class="absolute top-2 right-2 bg-white/80 px-3 py-1 rounded-md font-semibold text-purple-600 flex items-center shadow-md">
+              <svg class="w-4 h-4 text-yellow-300 me-1" xmlns="http://www.w3.org/2000/svg" fill="currentColor"
+                viewBox="0 0 22 20">
+                <path
+                  d="M20.924 7.625a1.523 1.523 0 0 0-1.238-1.044l-5.051-.734-2.259-4.577a1.534 1.534 0 0 0-2.752 0L7.365 5.847l-5.051.734A1.535 1.535 0 0 0 1.463 9.2l3.656 3.563-.863 5.031a1.532 1.532 0 0 0 2.226 1.616L11 17.033l4.518 2.375a1.534 1.534 0 0 0 2.226-1.617l-.863-5.03L20.537 9.2a1.523 1.523 0 0 0 .387-1.575Z" />
+              </svg>
+              {{ stylist.ratings }}
+            </span>
+          </div>
+
+          <!-- Info -->
+          <h5 class="text-xl font-semibold text-gray-800 mb-2">{{ stylist.name }}</h5>
+          <p class="text-gray-600 text-sm mb-4">{{ stylist.description }}</p>
+
+          <div class="flex items-start justify-between mb-4">
+            <!-- Left Column -->
+            <div>
+              <span class="block text-purple-600 text-sm mb-1">{{ stylist.experience }}</span>
+              <div class="flex items-center gap-2">
+                <!-- Stars -->
+                <div class="flex items-center">
+                  <ng-container *ngFor="let star of [1,2,3,4,5]; let i = index">
+                    <svg class="w-4 h-4" xmlns="http://www.w3.org/2000/svg" fill="currentColor"
+                      [ngClass]="i < stylist.review_ratings ? 'text-yellow-400' : 'text-gray-300'" viewBox="0 0 22 20">
+                      <path
+                        d="M20.924 7.625a1.523 1.523 0 0 0-1.238-1.044l-5.051-.734-2.259-4.577a1.534 1.534 0 0 0-2.752 0L7.365 5.847l-5.051.734A1.535 1.535 0 0 0 1.463 9.2l3.656 3.563-.863 5.031a1.532 1.532 0 0 0 2.226 1.616L11 17.033l4.518 2.375a1.534 1.534 0 0 0 2.226-1.617l-.863-5.03L20.537 9.2a1.523 1.523 0 0 0 .387-1.575Z" />
+                    </svg>
+                  </ng-container>
+                </div>
+                <span class="text-sm text-gray-600">{{ stylist.reviews }}</span>
+              </div>
+            </div>
+
+            <!-- Right Column -->
+            <div class="text-right">
+              <span
+                [ngClass]="stylist.statusText === 'Available Today' ? 'text-green-600 font-semibold text-sm' : 'text-red-500 font-semibold text-sm'">
+                {{ stylist.statusText }} </span>
+              <div>
+
+                <span [ngClass]="
+                stylist.bookingMessage.includes('Available') || stylist.bookingMessage.includes('Booking is opened')
+                 ? 'text-green-600 font-semibold text-sm' : 'text-red-500 font-semibold text-xs'">
+                  {{ stylist.bookingMessage }}
+                </span>
+              </div>
+            </div>
+          </div>
+          <!-- Book Button -->
+          <button
+            class="w-full bg-lightblue text-purple-600 py-2 rounded-lg font-semibold hover:bg-purple-200 transition-colors"
+            [disabled]="!stylist.canBook" (click)="bookStylist(stylist); $event.stopPropagation()">
+            Book Appointment
+          </button>
+        </div>
+      </div>
+    </div>
+
+
+
+    <div *ngIf="selectedStylistCategory === 'All' || selectedStylistCategory === 'SkinStylist'">
+      <!-- Heading Section -->
+      <div class="text-center mb-16 mt-20">
+        <!-- Gradient Heading -->
+        <h1
+          class="text-4xl md:text-5xl font-extrabold bg-gradient-to-r from-purple-700 via-pink-500 to-rose-400 bg-clip-text text-transparent mb-4 drop-shadow-sm">
+          Skin Stylist
+          <!-- Underline Accent -->
+          <span class="block w-20 h-1 bg-gradient-to-r from-pink-400 to-purple-600 mx-auto mt-3 rounded-full"></span>
+        </h1>
+
+        <!-- Subtitle -->
+        <p class="text-lg md:text-xl text-gray-600 max-w-2xl mx-auto leading-relaxed">
+          Discover our <span class="text-purple-600 font-semibold">premium hair styling services</span>
+          to enhance your look with professional care.
+        </p>
+      </div>
+
+      <!-- Stylists Grid -->
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div *ngFor="let stylist of skinStylists"
+          class="service-card bg-white/80 rounded-2xl p-6 shadow-lg hover:shadow-xl transition-shadow cursor-pointer"
+          (click)="goToStylist(stylist)">
+
+          <!-- Image + Rating -->
+          <div class="relative rounded-xl overflow-hidden mb-4">
+            <img [src]="stylist.image" [alt]="stylist.name" class="w-full h-48 object-cover rounded-xl" />
+
+            <!-- Rating Badge -->
+            <span
+              class="absolute top-2 right-2 bg-white/80 px-3 py-1 rounded-md font-semibold text-purple-600 flex items-center shadow-md">
+              <svg class="w-4 h-4 text-yellow-300 me-1" xmlns="http://www.w3.org/2000/svg" fill="currentColor"
+                viewBox="0 0 22 20">
+                <path
+                  d="M20.924 7.625a1.523 1.523 0 0 0-1.238-1.044l-5.051-.734-2.259-4.577a1.534 1.534 0 0 0-2.752 0L7.365 5.847l-5.051.734A1.535 1.535 0 0 0 1.463 9.2l3.656 3.563-.863 5.031a1.532 1.532 0 0 0 2.226 1.616L11 17.033l4.518 2.375a1.534 1.534 0 0 0 2.226-1.617l-.863-5.03L20.537 9.2a1.523 1.523 0 0 0 .387-1.575Z" />
+              </svg>
+              {{ stylist.review_ratings }}
+            </span>
+          </div>
+
+          <!-- Stylist Info -->
+          <h5 class="text-xl font-semibold text-gray-800 mb-2">{{ stylist.name }}</h5>
+          <p class="text-gray-600 text-sm mb-4">{{ stylist.expertise }}</p>
+
+          <div class="flex items-start justify-between mb-4">
+            <!-- Left Column -->
+            <div>
+              <span class="block text-purple-600 text-sm mb-1">{{ stylist.experience }}</span>
+              <div class="flex items-center gap-2">
+                <!-- Stars -->
+                <div class="flex items-center">
+                  <ng-container *ngFor="let star of [1,2,3,4,5]; let i = index">
+                    <svg class="w-4 h-4" xmlns="http://www.w3.org/2000/svg" fill="currentColor"
+                      [ngClass]="i < stylist.review_ratings ? 'text-yellow-400' : 'text-gray-300'" viewBox="0 0 22 20">
+                      <path
+                        d="M20.924 7.625a1.523 1.523 0 0 0-1.238-1.044l-5.051-.734-2.259-4.577a1.534 1.534 0 0 0-2.752 0L7.365 5.847l-5.051.734A1.535 1.535 0 0 0 1.463 9.2l3.656 3.563-.863 5.031a1.532 1.532 0 0 0 2.226 1.616L11 17.033l4.518 2.375a1.534 1.534 0 0 0 2.226-1.617l-.863-5.03L20.537 9.2a1.523 1.523 0 0 0 .387-1.575Z" />
+                    </svg>
+                  </ng-container>
+                </div>
+                <span class="text-xs text-gray-600">{{ stylist.reviews }}</span>
+              </div>
+            </div>
+
+            <!-- Right Column -->
+            <div class="text-right">
+              <span
+                [ngClass]="stylist.statusText === 'Available Today' ? 'text-green-600 font-semibold text-sm' : 'text-red-500 font-semibold text-sm'">
+                {{ stylist.statusText }} </span>
+              <div>
+                <span [ngClass]="stylist.bookingMessage.includes('Available') || stylist.bookingMessage.includes('Booking is opened')
+                 ? 'text-green-600 font-semibold text-sm'
+                 : 'text-red-500 font-semibold text-xs'
+                 ">
+                  {{ stylist.bookingMessage }}
+                </span>
+              </div>
+            </div>
+          </div>
+          <!-- Book Button -->
+          <button
+            class="w-full bg-lightblue text-purple-600 py-2 rounded-lg font-semibold hover:bg-purple-200 transition-colors"
+            [disabled]=" !stylist.canBook" (click)="bookStylist(stylist); $event.stopPropagation()">
+            Book Appointment
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div *ngIf="selectedStylistCategory === 'All' || selectedStylistCategory === 'NailStylist'">
+      <!-- Heading Section -->
+      <div class="text-center mb-16 mt-20">
+        <!-- Gradient Heading -->
+        <h1
+          class="text-4xl md:text-5xl font-extrabold bg-gradient-to-r from-purple-700 via-pink-500 to-rose-400 bg-clip-text text-transparent mb-4 drop-shadow-sm">
+          Nail Stylists
+          <!-- Underline Accent -->
+          <span class="block w-20 h-1 bg-gradient-to-r from-pink-400 to-purple-600 mx-auto mt-3 rounded-full"></span>
+        </h1>
+
+        <!-- Subtitle -->
+        <p class="text-lg md:text-xl text-gray-600 max-w-2xl mx-auto leading-relaxed">
+          Discover our <span class="text-purple-600 font-semibold">premium hair styling services</span>
+          to enhance your look with professional care.
+        </p>
+      </div>
+
+      <!-- Stylists Grid -->
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div *ngFor="let stylist of nailStylists"
+          class="service-card bg-white/80 rounded-2xl p-6 shadow-lg hover:shadow-xl transition-shadow cursor-pointer"
+          (click)="goToStylist(stylist)">
+
+          <!-- Image + Rating Badge -->
+          <div class="relative rounded-xl overflow-hidden mb-4">
+            <img [src]="stylist.image" [alt]="stylist.name" class="w-full h-48 object-cover rounded-xl" />
+
+            <span
+              class="absolute top-2 right-2 bg-white/80 px-3 py-1 rounded-md font-semibold text-purple-600 flex items-center shadow-md">
+              <svg class="w-4 h-4 text-yellow-300 me-1" xmlns="http://www.w3.org/2000/svg" fill="currentColor"
+                viewBox="0 0 22 20">
+                <path
+                  d="M20.924 7.625a1.523 1.523 0 0 0-1.238-1.044l-5.051-.734-2.259-4.577a1.534 1.534 0 0 0-2.752 0L7.365 5.847l-5.051.734A1.535 1.535 0 0 0 1.463 9.2l3.656 3.563-.863 5.031a1.532 1.532 0 0 0 2.226 1.616L11 17.033l4.518 2.375a1.534 1.534 0 0 0 2.226-1.617l-.863-5.03L20.537 9.2a1.523 1.523 0 0 0 .387-1.575Z" />
+              </svg>
+              {{ stylist.ratings }}
+            </span>
+          </div>
+
+          <!-- Stylist Info -->
+          <h5 class="text-xl font-semibold text-gray-800 mb-2">{{ stylist.name }}</h5>
+          <p class="text-gray-600 text-sm mb-4">{{ stylist.expertise }}</p>
+
+          <!-- Experience, Stars (Left) & Status Info (Right) -->
+          <div class="flex items-start justify-between mb-4">
+            <!-- Left Column -->
+            <div>
+              <span class="block text-purple-600 text-sm mb-1">{{ stylist.experience }}</span>
+              <div class="flex items-center gap-2">
+                <!-- Stars -->
+                <div class="flex items-center">
+                  <ng-container *ngFor="let star of [1,2,3,4,5]; let i = index">
+                    <svg class="w-4 h-4" xmlns="http://www.w3.org/2000/svg" fill="currentColor"
+                      [ngClass]="i < stylist.review_ratings ? 'text-yellow-400' : 'text-gray-300'" viewBox="0 0 22 20">
+                      <path
+                        d="M20.924 7.625a1.523 1.523 0 0 0-1.238-1.044l-5.051-.734-2.259-4.577a1.534 1.534 0 0 0-2.752 0L7.365 5.847l-5.051.734A1.535 1.535 0 0 0 1.463 9.2l3.656 3.563-.863 5.031a1.532 1.532 0 0 0 2.226 1.616L11 17.033l4.518 2.375a1.534 1.534 0 0 0 2.226-1.617l-.863-5.03L20.537 9.2a1.523 1.523 0 0 0 .387-1.575Z" />
+                    </svg>
+                  </ng-container>
+                </div>
+                <span class="text-sm text-gray-600">{{ stylist.reviews }}</span>
+              </div>
+            </div>
+
+            <!-- Right Column -->
+            <div class="text-right">
+              <span
+                [ngClass]="stylist.statusText === 'Available Today' ? 'text-green-600 font-semibold text-sm' : 'text-red-500 font-semibold text-sm'">
+                {{ stylist.statusText }} </span>
+              <div>
+                <span [ngClass]="
+                stylist.bookingMessage.includes('Available') || stylist.bookingMessage.includes('Booking is opened')
+                ? 'text-green-600 font-semibold text-sm'
+                   : 'text-red-500 font-semibold text-xs'">
+                  {{ stylist.bookingMessage }}
+                </span>
+              </div>
+            </div>
+          </div>
+          <!-- Book Button -->
+          <button
+            class="w-full bg-lightblue text-purple-600 py-2 rounded-lg font-semibold hover:bg-purple-200 transition-colors"
+            [disabled]="!stylist.canBook" (click)="bookStylist(stylist); $event.stopPropagation()">
+            Book Appointment
+          </button>
+
+        </div>
+      </div>
+    </div>
+
+
+  </div>
+
+</section>

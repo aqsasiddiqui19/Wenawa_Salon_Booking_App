@@ -1,0 +1,351 @@
+{
+  "Service": 
+  {
+    "hairServices": [
+      {
+        "id": "1",
+        "name": "Cut & Style",
+        "image": "/assets/Images/servicesImages/hairServices/hairService_image_1.png",
+        "description": "Professional cuts and styling tailored to your face shape and lifestyle.",
+        "duration": 45,
+        "price": 90,
+        "limit":3,
+        "count": 0 ,
+        "quantity": 0,
+        "category": "Hair"
+      },
+      {
+        "id": "2",
+        "name": "Color & Highlights",
+        "image": "/assets/Images/servicesImages/hairServices/hairService_image_2.png",
+        "description": "Full color transformations, highlights, and balayage techniques.",
+        "duration": 45,
+        "price": 90,
+        "limit":3,
+        "count": 0 ,
+        "quantity": 0,
+        "category": "Hair"
+      },
+      {
+        "id": "3",
+        "name": "Hair Treatments",
+        "image": "/assets/Images/servicesImages/hairServices/hairService_image_3.png",
+        "description": "Deep conditioning, keratin treatments, and scalp therapy",
+        "duration": 45,
+        "price": 90,
+        "limit":3,
+        "count": 0 ,
+        "quantity": 0,
+        "category": "Hair"
+      },
+      {
+        "id": "4",
+        "name": "Precision Haircut",
+        "image": "/assets/Images/servicesImages/hairServices/hairService_image_4.png",
+        "description": "Customized haircut to enhance your facial features and personal style.",
+    "duration": 45,
+        "price": 90,
+        "limit":3,
+        "count": 0 ,
+        "quantity": 0,
+        "category": "Hair"
+      },
+      {
+        "id": "5",
+        "name": "Keratin Treatment",
+        "image": "/assets/Images/servicesImages/hairServices/hairService_image_5.png",
+        "description": "Smoothing treatment that eliminates frizz and reduces styling time",
+        "duration": 45,
+        "quantity": 0,
+        "price": 90,
+        "limit":3,
+        "count": 0 ,
+        "category": "Hair"
+      },
+
+      {
+        "id": "6",
+        "name": "Scalp Treatment",
+        "image": "/assets/Images/servicesImages/hairServices/hairService_image_6.png",
+        "description": "Revitalizing treatment to promote healthy hair growth and scalp.",
+        "duration": 45,
+        "price": 90,
+        "limit":3,
+        "count": 0 ,
+        "quantity": 0,
+        "category": "Hair"
+      },
+
+      {
+        "id": "7",
+        "name": "Hair Extensions",
+        "image": "/assets/Images/servicesImages/hairServices/hairService_image_7.png",
+        "description": "High-quality extensions for instant length and volume with natural look.",
+       "duration": 45,
+        "price": 90,
+        "limit":3,
+        "quantity": 0,
+        "count": 0 ,
+        "category": "Hair"
+      },
+      {
+        "id": "8",
+        "name": "Deep Conditioning",
+        "image": "/assets/Images/servicesImages/hairServices/hairService_image_8.png",
+        "description": "Intensive moisture treatment to repair and revitalize damaged hair.",
+       "duration": 45,
+        "quantity": 0,
+        "price": 90,
+        "limit":3,
+        "count": 0 ,
+        "category": "Hair"
+      },
+      {
+        "id": "9",
+        "name": "Hair Styling",
+        "image": "/assets/Images/servicesImages/hairServices/hairService_image_9.png",
+        "description": "Wedding, prom, or event hairstyling for your perfect look.",
+     "duration": 45,
+        "price": 90,
+        "limit":3,
+        "quantity": 0,
+        "count": 0 ,
+        "category": "Hair"
+      }
+    ],
+
+    "skinServices": [
+      {
+        "id": "1",
+        "name": "Signature Facial",
+        "description": "Deep cleansing, exfoliation, and hydration for radiant skin",
+        "image": "/assets/Images/servicesImages/skinServices/skinService_image_1.png",
+        "duration": 45,
+        "price": 90,
+        "limit":3,
+        "quantity": 0,
+        "count": 0 ,
+                "category": "Skin"
+      },
+      
+      {
+        "id": "2",
+        "name": "Gold Facial",
+        "description": "Luxurious treatment with gold particles for anti-aging benefits",
+        "image": "/assets/Images/servicesImages/skinServices/skinService_image_2.png",
+        "duration": 45,
+        "price": 90,
+        "limit":3,
+        "quantity": 0,
+        "count": 0 ,
+        "category": "Skin"
+      },
+
+      {
+        "id": "3",
+        "name": "Microdermabrasion",
+        "description": "Exfoliation treatment to remove dead skin cells and reveal fresh skin",
+        "image": "/assets/Images/servicesImages/skinServices/skinService_image_3.png",
+        "category": "Skin",
+   "duration": 45,
+        "price": 90,
+        "limit":3,
+        "quantity": 0,
+        "count": 0 
+      },
+
+      {
+        "id": "4",
+        "name": "Chemical Peel",
+        "description": "Improves skin texture and reduces fine lines and acne scars",
+        "image": "/assets/Images/servicesImages/skinServices/skinService_image_4.png",
+        "duration": 45,
+        "price": 90,
+        "limit":3,
+        "quantity": 0,
+        "count": 0 ,
+        "category": "Skin"
+      },
+
+      {
+        "id": "5",
+        "name": "LED Light Therapy",
+        "description": "Improves skin texture and reduces fine lines and acne scars",
+        "image": "/assets/Images/servicesImages/skinServices/skinService_image_5.png",
+       "duration": 45,
+        "price": 90,
+        "limit":3,
+        "quantity": 0,
+        "count": 0 ,
+        "category": "Skin"
+      },
+
+      {
+        "id": "6",
+        "name": "HydraFacial",
+        "description": "Improves skin texture and reduces fine lines and acne scars",
+        "image": "/assets/Images/servicesImages/skinServices/skinService_image_6.png",
+        "duration": 45,
+        "price": 90,
+        "limit":3,
+        "quantity": 0,
+        "count": 0 ,      
+        "category": "Skin"
+      },
+
+      {
+        "id": "7",
+        "name": "HydraFacial",
+        "description": "Improves skin texture and reduces fine lines and acne scars",
+        "image": "/assets/Images/servicesImages/skinServices/skinService_image_7.png",
+        "duration": 45,
+        "price": 90,
+        "limit":3,
+        "quantity": 0,
+        "count": 0 ,      
+        "category": "Skin"
+      },
+
+      {
+        "id": "8",
+        "name": "Oxygen Facial",
+        "description": "Infuses oxygen and nutrients for instant glow and hydration.",
+        "image": "/assets/Images/servicesImages/skinServices/skinService_image_8.png",
+        "duration": 45,
+        "price": 90,
+        "limit":3,
+        "quantity": 0,
+        "count": 0 ,     
+        "category": "Skin"
+      },
+
+      {
+        "id": "9",
+        "name": "Radiofrequency",
+        "description": "Stimulates collagen production for firmer, younger-looking skin.",
+        "image": "/assets/Images/servicesImages/skinServices/skinService_image_9.png",
+       "duration": 45,
+        "price": 90,
+        "limit":3,
+        "quantity": 0,
+        "count": 0 ,
+       "category": "Skin"
+      }
+    ],
+    
+    "nailServices": [
+      {
+        "id": 1,
+        "name": "Classic Manicure",
+        "image": "/assets/Images/servicesImages/nailServices/nailService_image_1.png",
+        "description": "Traditional nail shaping, cuticle care, hand massage, and polish application.",
+        "duration": 45,
+        "price": 90,
+        "limit":3,
+        "quantity": 0,
+        "count": 0 ,
+        "category": "Nail"
+      },
+      {
+        "id": 2,
+        "name": "Gel Polish Manicure",
+        "image": "/assets/Images/servicesImages/nailServices/nailService_image_2.png",
+        "description": "Long-lasting manicure with UV-cured gel polish that lasts up to 3 weeks.",
+        "duration": 45,
+        "price": 90,
+        "limit":3,
+        "quantity": 0,
+        "count": 0 ,
+        "category": "Nail"
+      },
+      {
+        "id": 3,
+        "name": "Acrylic Full Set",
+        "image": "/assets/Images/servicesImages/nailServices/nailService_image_3.png",
+        "description": "Create length and strength with acrylic extensions customized to your desired shape.",
+           "duration": 45,
+        "price": 90,
+        "limit":3,
+        "quantity": 0,
+        "count": 0 ,
+        "category": "Nail"
+      },
+      {
+        "id": 4,
+        "name": "Dip Powder Manicure",
+        "image": "/assets/Images/servicesImages/nailServices/nailService_image_4.png",
+        "description": "Enhanced natural nails with colored powder for a durable, lightweight finish.",
+        "duration": 45,
+        "price": 90,
+        "limit":3,
+        "quantity": 0,
+        "count": 0 ,
+        "category": "Nail"
+      },
+      {
+        "id": 5,
+        "name": "Luxe Pedicure",
+        "image": "/assets/Images/servicesImages/nailServices/nailService_image_5.png",
+        "description": "Indulgent foot treatment including exfoliation, massage, and polish for silky soft feet.",
+           "duration": 45,
+        "price": 90,
+        "limit":3,
+        "quantity": 0,
+        "count": 0 ,
+        "category": "Nail"
+      },
+      {
+        "id": 6,
+        "name": "Nail Art Design",
+        "image": "/assets/Images/servicesImages/nailServices/nailService_image_6.png",
+        "description": "Indulgent foot treatment including exfoliation, massage, and polish for silky soft feet.",
+          "duration": 45,
+        "price": 90,
+        "limit":3,
+        "quantity": 0,
+        "count": 0 ,
+        "category": "Nail"
+      },
+      {
+        "id": 7,
+        "name": "Bridal Package",
+        "image": "/assets/Images/servicesImages/nailServices/nailService_image_7.png",
+        "description": "Special occasion manicure and pedicure with extended massage and luxury polish.",
+           "duration": 45,
+        "price": 90,
+        "limit":3,
+        "quantity": 0,
+        "count": 0 ,
+        "category": "Nail"
+      },
+      {
+        "id": 8,
+        "name": "Builder Gel Overlay",
+        "image": "/assets/Images/servicesImages/nailServices/nailService_image_8.png",
+        "description": "Reinforce your natural nails with flexible builder gel for added strength.",
+         "duration": 45,
+        "price": 90,
+        "limit":3,
+        "quantity": 0,
+        "count": 0 ,
+        "category": "Nail"
+      },
+      {
+        "id": 9,
+        "name": "SNS Manicure",
+        "image": "/assets/Images/servicesImages/nailServices/nailService_image_9.png",
+        "description": "Signature dipping system with vitamins and minerals for nail health and duability",
+          "duration": 45,
+        "price": 90,
+        "limit":3,
+        "quantity": 0,
+        "count": 0 ,
+        "category": "Nail"
+      }
+    ]
+  }
+}
+
+
+
+

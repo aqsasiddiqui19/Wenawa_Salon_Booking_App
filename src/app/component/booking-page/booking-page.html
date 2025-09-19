@@ -1,0 +1,128 @@
+<div class="mb-20 mt-20">
+  <!-- Heading -->
+  <div class="text-center mb-12">
+    <h1
+      class="text-4xl md:text-5xl font-extrabold bg-gradient-to-r from-purple-700 via-pink-500 to-rose-400 bg-clip-text text-transparent mb-6 drop-shadow-sm inline-block relative">
+      Book an Appointment <span
+        class="block w-20 h-1 bg-gradient-to-r from-pink-400 to-purple-600 mx-auto mt-3 rounded-full"></span>
+    </h1>
+  </div>
+
+  <!-- Form Card -->
+  <div class="max-w-3xl mx-auto p-6 bg-white shadow-2xl rounded-3xl">
+    <form [formGroup]="bookingForm" class="space-y-8">
+
+      <!-- Booked Services -->
+      <div *ngIf="bookedServices.length > 0; else noBookings"
+        class="bg-purple-50 p-6 rounded-2xl shadow border border-purple-200">
+        <h4 class="text-lg font-semibold mb-4 text-purple-800">Booked Services</h4>
+        <ul class="space-y-3">
+          <li *ngFor="let booked of bookedServices"
+            class="flex justify-between items-center bg-white p-4 rounded-xl shadow-sm border hover:shadow-md transition transform hover:-translate-y-0.5">
+            <div class="flex flex-col sm:flex-row sm:items-center gap-2">
+              <span class="text-gray-800 font-medium">
+                {{ booked.name }} - ${{ booked.price }} ({{ booked.duration }} mins)
+              </span>
+              <span class="text-purple-600 font-semibold">× {{ booked.quantity }}</span>
+            </div>
+            <div class="flex gap-2">
+              <button type="button" (click)="unbookService(booked)"
+                class="px-3 py-1 bg-purple-500 text-white rounded-lg hover:bg-purple-600 transition transform hover:scale-105">
+                -
+              </button>
+              <button type="button" (click)="bookService(booked)" [disabled]="booked.quantity >= booked.limit"
+                class="px-3 py-1 bg-purple-500 text-white rounded-lg hover:bg-purple-600 disabled:bg-gray-300 disabled:cursor-not-allowed transition transform hover:scale-105">
+                +
+              </button>
+            </div>
+          </li>
+        </ul>
+
+        <div class="mt-4 text-gray-700 space-y-1">
+          <p><strong>Total Price:</strong> ${{ totalPrice }}</p>
+          <p><strong>Total Duration:</strong> {{ totalDuration }} mins</p>
+        </div>
+
+        <button type="button" (click)="clearBooking()"
+          class="mt-6 w-full bg-purple-600 text-white py-3 rounded-lg font-semibold hover:bg-purple-700 transition transform hover:scale-[1.02]">
+          Clear All
+        </button>
+      </div>
+
+      <ng-template #noBookings>
+        <p class="text-gray-500 italic text-center">No booked services yet.</p>
+      </ng-template>
+
+      <!-- Booked Stylists -->
+      <div *ngIf="bookedStylists.length > 0; else noStylistBookings"
+        class="bg-purple-50 p-6 rounded-2xl shadow border border-purple-200">
+        <h4 class="text-lg font-semibold mb-4 text-purple-800">Booked Stylists</h4>
+        <ul class="space-y-3">
+          <li *ngFor="let booked of bookedStylists"
+            class="flex justify-between items-center bg-white p-4 rounded-xl shadow-sm border hover:shadow-md transition transform hover:-translate-y-0.5">
+            <span class="text-gray-800 font-medium">{{ booked.name }}</span>
+          </li>
+        </ul>
+
+        <button type="button" (click)="clearStylistBooking()"
+          class="mt-6 w-full bg-purple-600 text-white py-3 rounded-lg font-semibold hover:bg-purple-700 transition transform hover:scale-[1.02]">
+          Clear All
+        </button>
+      </div>
+
+      <ng-template #noStylistBookings>
+        <p class="text-gray-500 italic text-center">No booked stylist yet.</p>
+      </ng-template>
+
+      <!-- Form Inputs -->
+      <div class="space-y-6 bg-purple-50 p-6 rounded-2xl shadow border border-purple-200">
+        <div>
+          <label class="block text-purple-800 font-medium mb-2">Name:</label>
+          <input type="text" formControlName="name"
+            class="w-full border border-purple-300 rounded-lg p-3 focus:ring-2 focus:ring-purple-400 focus:outline-none" />
+          <div *ngIf="bookingForm.get('name')?.invalid && bookingForm.get('name')?.touched"
+            class="text-red-500 text-sm mt-1">
+            Name is required (min 2 characters)
+          </div>
+        </div>
+
+        <div>
+          <label class="block text-purple-800 font-medium mb-2">Phone</label>
+          <input type="text" formControlName="phone"
+            class="w-full border border-purple-300 rounded-lg p-3 focus:ring-2 focus:ring-purple-400 focus:outline-none" />
+          <div *ngIf="bookingForm.get('phone')?.invalid && bookingForm.get('phone')?.touched"
+            class="text-red-500 text-sm mt-1">
+            Enter a valid phone number (e.g., +92-3052667875)
+          </div>
+        </div>
+
+        <div>
+          <label class="block text-purple-800 font-medium mb-2">Preferred Date & Time:</label>
+          <input type="datetime-local" formControlName="preferredDateTime"
+            class="w-full border border-purple-300 rounded-lg p-3 focus:ring-2 focus:ring-purple-400 focus:outline-none" />
+          <div *ngIf="bookingForm.get('preferredDateTime')?.invalid && bookingForm.get('preferredDateTime')?.touched"
+            class="text-red-500 text-sm mt-1">
+            Date and time are required
+          </div>
+        </div>
+      </div>
+
+
+      <!-- Submit -->
+      <button type="button" (click)="submitBooking()"
+        [disabled]="bookingForm.invalid || (bookedServices.length === 0 && bookedStylists.length === 0)" class="w-full bg-purple-600 text-white py-3 rounded-lg font-semibold 
+               hover:bg-purple-700 disabled:bg-gray-300 disabled:cursor-not-allowed 
+               transition transform hover:scale-[1.02]">
+        Submit Booking
+      </button>
+
+      <!-- <pre>Form valid: {{ bookingForm.valid }}</pre>
+<pre>bookedServices: {{ bookedServices.length }}</pre>
+<pre>bookedStylists: {{ bookedStylists.length }}</pre> -->
+
+      <div *ngIf="submitted" class="mt-4 text-purple-600 font-semibold text-center animate-pulse">
+        {{ successMessage }}
+      </div>
+    </form>
+  </div>
+</div>

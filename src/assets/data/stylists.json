@@ -1,0 +1,671 @@
+{
+  "Stylist": {
+    "hairStylists": [
+      {
+        "id": "1",
+        "name": "Emma Richardson",
+        "image": "/assets/Images/stylistsImages/hairStylists/hair_image_1.png",
+        "description": "Professional female hair stylist with blonde highlights and modern haircut smiling in salon environment",
+        "experience": "8+ years experience",
+        "expertise": "Specializing in modern cuts and vibrant color transformations. Over 8 years of experience in premium salons.",
+        "category": "HairStylist",
+        "ratings": "5.0",
+        "review_ratings": "4.0",
+            "time": {
+          "openingTime": {
+            "time": "01:00",
+            "format": "PM"
+          
+          },
+          "closingTime": {
+            "time": "09:00",
+            "format": "PM"
+          }
+        },
+        "statusText": "",
+        "reviews": "128 reviews"
+      },
+      {
+        "id": "2",
+        "name": "Sophia Martinez",
+        "image": "/assets/Images/stylistsImages/hairStylists/hair_image_2.png",
+        "description": "Creative hair colorist with vibrant hair and artistic background showcasing color work.",
+        "experience": "5+ years experience",
+        "expertise": " color specialist known for creating vibrant, dimensional color that grows out beautifully",
+        "category": "HairStylist",
+        "ratings": "4.0",
+        "review_ratings": "4.0",
+           "time": {
+          "openingTime": {
+            "time": "01:00",
+            "format": "PM"
+          
+          },
+          "closingTime": {
+            "time": "09:00",
+            "format": "PM"
+          }
+        },
+        "statusText": "",
+        "reviews": "130 reviews"
+      },
+      {
+        "id": "3",
+        "name": "Olivia Parker",
+        "image": "/assets/Images/stylistsImages/hairStylists/hair_image_3.png",
+        "description": "Elegant bridal hair stylist working on wedding updo in luxury salon setting",
+        "price": 90,
+        "experience": "7+ years experience",
+        "expertise": " Bridal specialist creating timeless, elegant hairstyles that complement each bride's unique beauty",
+        "category": "HairStylist",
+        "ratings": "4.5",
+        "review_ratings": "4.0",
+          "time": {
+          "openingTime": {
+            "time": "01:00",
+            "format": "PM"
+          
+          },
+          "closingTime": {
+            "time": "09:00",
+            "format": "PM"
+          }
+        },
+        "statusText": "",
+        "reviews": "95 reviews"
+      },
+      {
+        "id": "4",
+        "name": "Jasmine Williams",
+        "image": "/assets/Images/stylistsImages/hairStylists/hair_image_4.png",
+        "description": "Natural hair specialist with curly hair textures and organic products background.",
+        "experience": "4+ years experience",
+        "expertise": " Natural hair expert specializing in curl definition, maintenance, and healthy hair growth techniques.",
+        "category": "HairStylist",
+        "ratings": "5.0",
+        "review_ratings": "3.0",
+        "reviews": "128 reviews",
+         "time": {
+          "openingTime": {
+            "time": "01:00",
+            "format": "PM"
+          
+          },
+          "closingTime": {
+            "time": "09:00",
+            "format": "PM"
+          }
+        },
+        "statusText": ""
+      },
+      {
+        "id": "5",
+        "name": "Violet Jones",
+        "image": "/assets/Images/stylistsImages/hairStylists/hair_image_5.png",
+        "description": "Vintage hairstylist with retro aesthetic and classic pin-up style inspiration.",
+        "experience": "6+ years experience",
+        "expertise": " Retro and vintage hair specialist bringing classic Hollywood glamour to modern clients",
+        "category": "HairStylist",
+        "review_ratings": " 4.0",
+        "ratings": "4.5",
+           "time": {
+          "openingTime": {
+            "time": "01:00",
+            "format": "PM"
+          
+          },
+          "closingTime": {
+            "time": "09:00",
+            "format": "PM"
+          }
+        },
+        "statusText": "",
+        "reviews": "128 reviews"
+      },
+      {
+        "id": "6",
+        "name": "Lena Kim",
+        "image": "/assets/Images/stylistsImages/hairStylists/hair_image_6.png",
+        "description": "Expert in straight hair cutting techniques, keratin treatments, and sleek modern styles.",
+        "experience": "8+ years experience",
+        "category": "HairStylist",
+        "ratings": "5.0",
+        "review_ratings": "3.0",
+           "time": {
+          "openingTime": {
+            "time": "01:00",
+            "format": "PM"
+          
+          },
+          "closingTime": {
+            "time": "09:00",
+            "format": "PM"
+          }
+        },
+        "statusText": "",
+        "reviews": "128 reviews"
+      },
+      {
+        "id": "7",
+        "name": "Amara Thompson",
+        "image": "/assets/Images/stylistsImages/hairStylists/hair_image_7.png",
+        "description": "Intensive moisture treatment to repair and revitalize damaged hair.",
+        "price": 90,
+        "experience": "5+ years experience",
+        "expertise": " Creative director specializing in textured styles, braids, and avant-garde hair artistry",
+        "category": "HairStylist",
+        "ratings": "4.0",
+        "review_ratings": "5.0",
+          "time": {
+          "openingTime": {
+            "time": "01:00",
+            "format": "PM"
+          
+          },
+          "closingTime": {
+            "time": "09:00",
+            "format": "PM"
+          }
+        },
+        "statusText": "",
+        "reviews": "150 reviews"
+      },
+      {
+        "id": "8",
+        "name": "Sara Jonsan",
+        "image": "/assets/Images/stylistsImages/hairStylists/hair_image_8.png",
+        "description": "Intensive moisture treatment to repair and revitalize damaged hair.",
+        "price": 90,
+        "experience": "6+ years experience",
+        "expertise": " Creative director specializing in textured styles, braids, and avant-garde hair artistry",
+        "category": "HairStylist",
+        "ratings": "4.5",
+        "review_ratings": " 5.0",
+          "time": {
+          "openingTime": {
+            "time": "01:00",
+            "format": "PM"
+          
+          },
+          "closingTime": {
+            "time": "09:00",
+            "format": "PM"
+          }
+        },
+        "statusText": "",
+        "reviews": "85 reviews"
+      },
+      {
+        "id": "9",
+        "name": "Emma Richardson",
+        "image": "/assets/Images/stylistsImages/hairStylists/hair_image_1.png",
+        "description": "Professional female hair stylist with blonde highlights and modern haircut smiling in salon environment",
+        "experience": "8+ years experience",
+        "expertise": "Specializing in modern cuts and vibrant color transformations. Over 8 years of experience in premium salons.",
+        "category": "HairStylist",
+        "ratings": "4.5",
+        "review_ratings": "4.0",
+        "time": {
+          "openingTime": {
+            "time": "01:00",
+            "format": "PM"
+          
+          },
+          "closingTime": {
+            "time": "09:00",
+            "format": "PM"
+          }
+        },
+        "statusText": "",
+        "reviews": "128 reviews"
+      }
+    ],
+
+
+    "skinStylists": [
+      {
+        "id": "1",
+        "name": "Sophia Martinez",
+        "image": "/assets/Images/stylistsImages/skinStylists/skin_image_1.png",
+        "available": true,
+        "experience": "8+ years experience",
+        "expertise": "Specializing in anti-aging facials and skin rejuvenation techniques.",
+        "category": "SkinStylist",
+        "ratings": "4.5",
+        "review_ratings": "4.0",
+         "time": {
+          "openingTime": {
+            "time": "01:00",
+            "format": "PM"
+          
+          },
+          "closingTime": {
+            "time": "09:00",
+            "format": "PM"
+          }
+        },
+        "statusText": "",
+        "reviews": "128 reviews"
+      },
+      {
+        "id": "2",
+        "name": "Emily Johnson",
+        "image": "/assets/Images/stylistsImages/skinStylists/skin_image_2.png",
+        "available": true,
+        "experience": "8+ years experience",
+        "expertise": "Emily is passionate about helping clients with acne-prone and sensitive skin achieve clear and healthy complexions",
+        "category": "SkinStylist",
+        "ratings": "4.5",
+        "review_ratings": "3.0",
+         "time": {
+          "openingTime": {
+            "time": "01:00",
+            "format": "PM"
+          
+          },
+          "closingTime": {
+            "time": "09:00",
+            "format": "PM"
+          }
+        },
+        "statusText": "",
+        "reviews": "100 reviews"
+      },
+      {
+        "id": "3",
+        "name": "Isabella Lee",
+        "image": "/assets/Images/stylistsImages/skinStylists/skin_image_3.png",
+        "price": 90,
+        "experience": "6+ years experience",
+        "available": true,
+        "expertise": " Isabella combines makeup artistry with skin care advice to enhance natural beauty and skin health.",
+        "category": "SkinStylist",
+        "ratings": "4.0",
+        "review_ratings": "5.0",
+         "time": {
+          "openingTime": {
+            "time": "01:00",
+            "format": "PM"
+          
+          },
+          "closingTime": {
+            "time": "09:00",
+            "format": "PM"
+          }
+        },
+        "statusText": "",
+        "reviews": "128 reviews"
+      },
+      {
+        "id": "4",
+        "name": "Mia Davis",
+        "image": "/assets/Images/stylistsImages/skinStylists/skin_image_4.png",
+        "experience": "6+ years experience",
+        "available": true,
+        "expertise": " Mia focuses on hydration treatments and glowing skin solutions tailored to each client’s unique needs.",
+        "category": "SkinStylist",
+        "ratings": "4.5",
+        "review_ratings": "4.0",
+         "time": {
+          "openingTime": {
+            "time": "01:00",
+            "format": "PM"
+          
+          },
+          "closingTime": {
+            "time": "09:00",
+            "format": "PM"
+          }
+        },
+        "statusText": "",
+        "reviews": "100 reviews"
+      },
+      {
+        "id": "5",
+        "name": "Wilson",
+        "image": "/assets/Images/stylistsImages/skinStylists/skin_image_5.png",
+        "description": "Vintage hairstylist with retro aesthetic and classic pin-up style inspiration.",
+        "experience": "8+ years experience",
+        "available": true,
+        "expertise": "She promotes natural and organic skin care products and treatments for healthy, glowing skin.",
+        "category": "SkinStylist",
+        "ratings": "5.0",
+        "review_ratings": "5.0",
+          "time": {
+          "openingTime": {
+            "time": "01:00",
+            "format": "PM"
+          
+          },
+          "closingTime": {
+            "time": "09:00",
+            "format": "PM"
+          }
+        },
+        "statusText": "",
+        "reviews": "128 reviews"
+      },
+      {
+        "id": "6",
+        "name": "Sophis Brown",
+        "image": "/assets/Images/stylistsImages/skinStylists/skin_image_6.png",
+        "experience": "4+ years experience",
+        "available": true,
+        "category": "SkinStylist",
+        "expertise": "Specializes in therapeutic facials and skin treatments that promote healing and radiance.",
+        "ratings": "4.0",
+        "review_ratings": "4.0",
+      "time": {
+          "openingTime": {
+            "time": "01:00",
+            "format": "PM"
+          
+          },
+          "closingTime": {
+            "time": "09:00",
+            "format": "PM"
+          }
+        },
+        "statusText": "",
+        "reviews": "55 reviews"
+      },
+      {
+        "id": "7",
+        "name": "Amara",
+        "image": "/assets/Images/stylistsImages/skinStylists/skin_image_7.png",
+        "price": 90,
+        "experience": "5+ years experience",
+        "available": true,
+        "expertise": "Specializes in acne treatment and skin rejuvenation, combining medical knowledge with the latest skincare technology.",
+        "category": "SkinStylist",
+        "ratings": "4.0",
+        "review_ratings": " 3.0",
+    "time": {
+          "openingTime": {
+            "time": "01:00",
+            "format": "PM"
+          
+          },
+          "closingTime": {
+            "time": "09:00",
+            "format": "PM"
+          }
+        },
+        "statusText": "",
+        "reviews": "150 reviews"
+      },
+      {
+        "id": "8",
+        "name": "Noah",
+        "image": "/assets/Images/stylistsImages/skinStylists/skin_image_8.png",
+        "price": 90,
+        "experience": "5+ years experience",
+        "available": true,
+        "expertise": "She is an expert in laser skin treatments and specializes in scar removal and skin resurfacing techniques.",
+        "category": "SkinStylist",
+        "ratings": "4.0",
+        "review_ratings": "4.0",
+        "time": {
+          "openingTime": {
+            "time": "01:00",
+            "format": "PM"
+          
+          },
+          "closingTime": {
+            "time": "09:00",
+            "format": "PM"
+          }
+        },
+        "statusText": "",
+        "reviews": "150 reviews"
+      },
+      {
+        "id": "9",
+        "name": "Davis",
+        "image": "/assets/Images/stylistsImages/skinStylists/skin_image_9.png",
+        "price": 90,
+        "experience": "5+ years experience",
+        "available": true,
+        "expertise": "Focuses on clinical skin therapy and advanced treatments for sensitive and problematic skin types.",
+        "category": "SkinStylist",
+        "ratings": "4.5",
+        "review_ratings": " 5.0",
+        "time": {
+          "openingTime": {
+            "time": "01:00",
+            "format": "PM"
+          
+          },
+          "closingTime": {
+            "time": "09:00",
+            "format": "PM"
+          }
+        },
+        "statusText": "",
+        "reviews": "170 reviews"
+      }
+    ],
+    "nailStylists": [
+      {
+        "id": "1",
+        "name": "Liam",
+        "image": "/assets/Images/stylistsImages/nailStylists/stylists_image_1.png",
+        "experience": "5+ years experience",
+        "available": false,
+        "expertise": "Expert in classic manicures and pedicures, known for his attention to detail.",
+        "category": "NailStylist",
+        "ratings": "5.0",
+        "review_ratings": "3.0",
+       "time": {
+          "openingTime": {
+            "time": "01:00",
+            "format": "PM"
+          
+          },
+          "closingTime": {
+            "time": "09:00",
+            "format": "PM"
+          }
+        },
+        "statusText": "",
+        "reviews": "100 reviews"
+      },
+      {
+        "id": "2",
+        "name": "Ethan ",
+        "image": "/assets/Images/stylistsImages/nailStylists/stylists_image_2.png",
+        "experience": "5+ years experience",
+        "available": true,
+        "expertise": "Expert in spa treatments combined with nail services for a relaxing experience.",
+        "category": "NailStylist",
+        "ratings": "4.5",
+        "review_ratings": "4.0",
+          "time": {
+          "openingTime": {
+            "time": "01:00",
+            "format": "PM"
+          
+          },
+          "closingTime": {
+            "time": "09:00",
+            "format": "PM"
+          }
+        },
+        "statusText": "",
+        "reviews": "200 reviews"
+      },
+      {
+        "id": "3",
+        "name": "Mason",
+        "image": "/assets/Images/stylistsImages/nailStylists/stylists_image_3.png",
+        "price": 90,
+        "experience": "6+ years experience",
+        "available": true,
+        "expertise": "Specializes in nail health and care, providing treatments for damaged nails",
+        "category": "NailStylist",
+        "ratings": "4.5",
+        "review_ratings": "3.0",
+        "time": {
+          "openingTime": {
+            "time": "01:00",
+            "format": "PM"
+          
+          },
+          "closingTime": {
+            "time": "09:00",
+            "format": "PM"
+          }
+        },
+        "statusText": "",
+        "reviews": "128 reviews"
+      },
+      {
+        "id": "4",
+        "name": "Jasmine Williams",
+        "image": "/assets/Images/stylistsImages/nailStylists/stylists_image_4.png",
+        "experience": "5+ years experience",
+        "available": false,
+        "expertise": "Specializes in gel nails and intricate nail art designs.",
+        "category": "NailStylist",
+        "ratings": "4.0",
+        "review_ratings": "5.0",
+         "time": {
+          "openingTime": {
+            "time": "01:00",
+            "format": "PM"
+          
+          },
+          "closingTime": {
+            "time": "09:00",
+            "format": "PM"
+          }
+        },
+        "statusText": "",
+        "reviews": "150 reviews"
+      },
+      {
+        "id": "5",
+        "name": "Ava",
+        "image": "/assets/Images/stylistsImages/nailStylists/stylists_image_5.png",
+        "experience": "8+ years experience",
+        "available": true,
+        "expertise": "Expert in classic manicures and pedicures with a gentle touch.",
+        "category": "NailStylist",
+        "ratings": "4.5",
+        "review_ratings": "3.0",
+        "time": {
+          "openingTime": {
+            "time": "01:00",
+            "format": "PM"
+          
+          },
+          "closingTime": {
+            "time": "09:00",
+            "format": "PM"
+          }
+        },
+        "statusText": "",
+        "reviews": "100 reviews"
+      },
+      {
+        "id": "6",
+        "name": "Isabella",
+        "image": "/assets/Images/stylistsImages/nailStylists/stylists_image_6.png",
+        "experience": "4+ years experience",
+        "available": true,
+        "expertise": "Expert in seasonal nail trends and unique color combinations.",
+        "category": "NailStylist",
+        "ratings": "5.0",
+        "review_ratings": "5.0",
+        "time": {
+          "openingTime": {
+            "time": "01:00",
+            "format": "PM"
+          
+          },
+          "closingTime": {
+            "time": "09:00",
+            "format": "PM"
+          }
+        },
+        "statusText": "",
+        "reviews": "85 reviews"
+      },
+      {
+        "id": "7",
+        "name": "Olivia Brown",
+        "image": "/assets/Images/stylistsImages/nailStylists/stylists_image_7.png",
+        "price": 90,
+        "experience": "8+ years experience",
+        "available": false,
+        "expertise": " Passionate about creative nail art and seasonal designs.",
+        "category": "NailStylist",
+        "ratings": "3.0",
+        "review_ratings": "4.0",
+         "time": {
+          "openingTime": {
+            "time": "01:00",
+            "format": "PM"
+          
+          },
+          "closingTime": {
+            "time": "09:00",
+            "format": "PM"
+          }
+        },
+        "statusText": "",
+        "reviews": "80 reviews"
+      },
+      {
+        "id": "8",
+        "name": "Sophia Martinez",
+        "image": "/assets/Images/stylistsImages/nailStylists/stylists_image_8.png",
+        "price": 90,
+        "experience": "8+ years experience",
+        "available": false,
+        "expertise": " Expert in classic manicures and pedicures with a gentle touch.",
+        "category": "NailStylist",
+        "ratings": "4.0",
+        "review_ratings": "4.0",
+        "reviews": "80 reviews",
+        "time": {
+          "openingTime": {
+            "time": "01:00",
+            "format": "PM"
+          
+          },
+          "closingTime": {
+            "time": "09:00",
+            "format": "PM"
+          }
+        },
+        "statusText": ""
+      },
+      {
+        "id": "9",
+        "name": "Emily Johnson",
+        "image": "/assets/Images/stylistsImages/nailStylists/stylists_image_9.png",
+        "price": 90,
+        "experience": "8+ years experience",
+        "available": false,
+        "expertise": "Specializes in gel nails and intricate nail art designs.",
+        "category": "NailStylist",
+        "ratings": "4.0",
+       "time": {
+          "openingTime": {
+            "time": "01:00",
+            "format": "PM"
+          
+          },
+          "closingTime": {
+            "time": "09:00",
+            "format": "PM"
+          }
+        },
+        "statustext": "",
+        "review_ratings": "5.0",
+        "reviews": "80 reviews"
+      }
+    ]
+  }
+}

@@ -1,0 +1,75 @@
+<nav class="bg-purple-700 border-purple-800 shadow-lg">
+  <div class="max-w-screen-xl flex flex-wrap items-center justify-between mx-auto p-4">
+    
+    <!-- Logo -->
+    <a href="/" class="flex items-center space-x-3 rtl:space-x-reverse">
+      <img src="" class="h-8" alt="" />
+      <span class="self-center text-2xl font-semibold whitespace-nowrap text-white">Glamour Salon</span>
+    </a>
+
+    <!-- Button -->
+<button type="button" (click)="toggleMenu()"
+        class="inline-flex items-center p-2 w-10 h-10 justify-center text-sm text-purple-100 rounded-lg
+               md:hidden hover:bg-purple-400 focus:outline-none focus:ring-200">
+  <span class="sr-only">Open main menu</span>
+  <svg *ngIf="!isMenuOpen" class="w-5 h-5" fill="none" viewBox="0 0 17 14">
+    <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+          d="M1 1h15M1 7h15M1 13h15"/>
+  </svg>
+
+  <svg *ngIf="isMenuOpen" xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-purple-100" fill="none" viewBox="0 0 24 24"
+       stroke="currentColor">
+    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+          d="M6 18L18 6M6 6l12 12"/>
+  </svg>
+</button>
+
+
+    <!-- Navbar Links -->
+    <div [ngClass]="{'hidden': !isMenuOpen, 'w-full': true, 'md:flex': true, 'md:w-auto': true}"
+         class="items-center justify-end md:order-2">
+      
+      <ul class="flex flex-col p-4 md:p-0 mt-4 font-medium border border-purple-300 rounded-lg 
+                 bg-purple-100 md:space-x-8 rtl:space-x-reverse md:flex-row md:mt-0 md:border-0 
+                 md:bg-transparent">
+        
+        <li>
+          <a routerLink="/index" aria-current="page"
+             class="block rounded-sm px-3 py-2 text-white bg-purple-800 
+                    md:bg-transparent md:text-white md:p-0 hover:text-purple-100">
+            Home
+          </a>
+        </li>
+
+        <li>
+          <a routerLink="/services" 
+             class="block py-2 px-3 rounded-sm hover:bg-purple-400 
+                    md:hover:bg-transparent md:hover:text-purple-200 md:p-0 text-white">
+            Services
+          </a>
+        </li>
+
+        <li>
+          <a routerLink="/stylists" 
+             class="block py-2 px-3 rounded-sm hover:bg-purple-400 
+                    md:hover:bg-transparent md:hover:text-purple-200 md:p-0 text-white">
+            Stylists
+          </a>
+        </li>
+
+        <li>
+          <a routerLink="/booking" 
+             class="block py-2 px-3 rounded-sm hover:bg-purple-400 
+                    md:hover:bg-transparent md:hover:text-purple-200 md:p-0 text-white">
+            Booking
+          </a>
+        </li>
+      </ul>
+    </div>
+
+  </div>
+</nav>
+<router-outlet></router-outlet>
+
+
+
